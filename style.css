@@ -325,7 +325,7 @@ h1 {
 }
 
 .goal-animation {
-    animation: goal-in 0.8s ease-out;
+    animation: goal-in 2.0s ease-out;
 }
 
 @media (prefers-reduced-motion: reduce) {
