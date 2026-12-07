@@ -65,7 +65,11 @@ h1 {
 
 
 
+
+/* 盖章动画 */
+
 @keyframes stamp-in {
+
     0% {
         transform: scale(1.6) rotate(-15deg);
         opacity: 0;
@@ -82,6 +86,47 @@ h1 {
     }
 }
 
-.stamp-image {
+/* 仅新获得的印章播放动画 */
+
+.new-stamp .stamp-image {
     animation: stamp-in 0.4s ease-out;
 }
+
+/* 扫码提示 */
+
+#notice {
+    font-size: 14px;
+    color: #777777;
+    line-height: 1.8;
+    min-height: 26px;
+}
+
+/* 集章完成提示 */
+
+#message.complete {
+    font-size: 22px;
+    font-weight: bold;
+    color: #52785b;
+}
+
+/* 重置按钮 */
+
+.reset-button {
+    margin-top: 30px;
+    padding: 12px 24px;
+    background: transparent;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    color: #777777;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* 尊重系统的减少动态效果设置 */
+
+@media (prefers-reduced-motion: reduce) {
+    .new-stamp .stamp-image {
+        animation: none;
+    }
+}
+
