@@ -34,10 +34,17 @@ for (let i = 1; i <= totalStamps; i++) {
         "stamp" + i
     );
 
-    if (collected.includes(i)) {
-        stamp.classList.add("collected");
-        stamp.textContent = "GET!";
-    }
+   
+if (collected.includes(i)) {
+    stamp.classList.add("collected");
+
+    stamp.innerHTML = `
+        <img src="images/stamp0${i}.svg"
+             alt="スタンプ ${i}"
+             class="stamp-image">
+    `;
+}
+
 }
 
 // 更新收集进度
