@@ -133,6 +133,7 @@ function renderStamps(newStamp = null) {
 
     const message = document.getElementById("message");
 
+    
     // 判断是否集齐4枚
     if (collected.length === totalStamps) {
 
@@ -150,7 +151,33 @@ function renderStamps(newStamp = null) {
 
         message.classList.remove("complete");
     }
+
+    // 新增：控制 GOAL 画面
+    const goal = document.getElementById("goal");
+
+    const isComplete =
+        collected.length === totalStamps;
+
+    goal.hidden = !isComplete;
+
+    // 获得最后一枚印章时
+    if (isComplete && newStamp !== null) {
+
+        goal.classList.add("goal-animation");
+
+        requestAnimationFrame(() => {
+            goal.scrollIntoView({
+                behavior: "smooth",
+                block: "center"
+            });
+        });
+
+    } else {
+
+        goal.classList.remove("goal-animation");
+    }
 }
+
 
 
 // ========================================
@@ -362,15 +389,17 @@ async function onScanSuccess(decodedText) {
 
     // 直接在当前页面获得印章
     collectStamp(Number(id));
+    // 尚未集齐时，返回印章显示区域
+    if (collected.length < totalStamps) {
 
-    // 返回印章显示区域
-    document.getElementById("progress")
-        .scrollIntoView({
+        document.getElementById("progress")
+         .scrollIntoView({
             block: "center",
             behavior: "smooth"
         });
-
+    }
     processing = false;
+
 }
 
 

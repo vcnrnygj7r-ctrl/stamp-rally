@@ -253,3 +253,85 @@ h1 {
         animation: none;
     }
 }
+
+
+
+/* ========================================
+   GOAL 画面
+   ======================================== */
+
+ #goal {
+    margin: 32px 0;
+    padding: 0;
+    background: transparent;
+}
+/* #goal {
+    margin: 32px 0;
+    padding: 40px 20px;
+
+    background: #eee6d3;
+    border-radius: 16px;
+
+    text-align: center;
+} */
+
+/* GOAL 上方的小标题 */
+
+.goal-subtitle {
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+/* GOAL 主标题 */
+
+.goal-title {
+    font-size: clamp(40px, 14vw, 64px);
+    letter-spacing: 4px;
+    margin: 12px 0;
+}
+
+.goal-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 20px auto;
+}
+
+#goal h3 {
+    font-size: 20px;
+}
+
+#goal p {
+    line-height: 1.8;
+}
+
+
+/* ========================================
+   GOAL 出现动画
+   ======================================== */
+
+@keyframes goal-in {
+
+    0% {
+        opacity: 0;
+        transform: translateY(30px) scale(0.95);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.goal-animation {
+    animation: goal-in 0.8s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .goal-animation {
+        animation: none;
+    }
+}
+
