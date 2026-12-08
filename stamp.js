@@ -171,6 +171,14 @@ function renderStamps(newStamp = null) {
                 block: "center"
             });
         });
+        setTimeout(() => {
+            if (collected.length === totalStamps) {
+                goal.scrollIntoView({
+                    behavior: "smooth",
+                    block: "center"
+                });
+            }
+        }, 1000);
 
     } else {
 

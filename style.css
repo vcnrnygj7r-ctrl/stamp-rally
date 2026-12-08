@@ -108,7 +108,7 @@ h1 {
 }
 
 .new-stamp .stamp-image {
-    animation: stamp-in 0.4s ease-out;
+    animation: stamp-in 1s ease-out;
 }
 
 
@@ -325,7 +325,7 @@ h1 {
 }
 
 .goal-animation {
-    animation: goal-in 2.0s ease-out;
+    animation: goal-in 1s ease-out 1s both;
 }
 
 @media (prefers-reduced-motion: reduce) {
