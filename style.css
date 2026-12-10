@@ -107,8 +107,10 @@ h1 {
     }
 }
 
+/* 印章动画播放时间 */
+
 .new-stamp .stamp-image {
-    animation: stamp-in 1s ease-out;
+    animation: stamp-in 0.8s ease-out;
 }
 
 
@@ -228,87 +230,28 @@ h1 {
 
 
 /* ========================================
-   11. 手机端适配
+   11. GOAL 画面
    ======================================== */
 
-@media (max-width: 375px) {
-
-    .container {
-        padding: 30px 18px;
-    }
-
-    .stamp-grid {
-        gap: 12px;
-    }
-}
-
-
-/* ========================================
-   12. 减少动态效果
-   ======================================== */
-
-@media (prefers-reduced-motion: reduce) {
-
-    .new-stamp .stamp-image {
-        animation: none;
-    }
-}
-
-
-
-/* ========================================
-   GOAL 画面
-   ======================================== */
-
- #goal {
+#goal {
     margin: 32px 0;
     padding: 0;
+
     background: transparent;
-}
-/* #goal {
-    margin: 32px 0;
-    padding: 40px 20px;
-
-    background: #eee6d3;
-    border-radius: 16px;
-
     text-align: center;
-} */
-
-/* GOAL 上方的小标题 */
-
-.goal-subtitle {
-    font-size: 12px;
-    letter-spacing: 3px;
-    font-weight: bold;
-}
-
-/* GOAL 主标题 */
-
-.goal-title {
-    font-size: clamp(40px, 14vw, 64px);
-    letter-spacing: 4px;
-    margin: 12px 0;
 }
 
 .goal-image {
     display: block;
     width: 100%;
     height: auto;
-    margin: 20px auto;
-}
 
-#goal h3 {
-    font-size: 20px;
-}
-
-#goal p {
-    line-height: 1.8;
+    margin: 0 auto;
 }
 
 
 /* ========================================
-   GOAL 出现动画
+   12. GOAL 出现动画
    ======================================== */
 
 @keyframes goal-in {
@@ -324,14 +267,40 @@ h1 {
     }
 }
 
+/* GOAL 动画播放时间 */
+
 .goal-animation {
-    animation: goal-in 1s ease-out 1s both;
+    animation: goal-in 1.5s ease-out;
 }
 
+
+/* ========================================
+   13. 手机端适配
+   ======================================== */
+
+@media (max-width: 375px) {
+
+    .container {
+        padding: 30px 18px;
+    }
+
+    .stamp-grid {
+        gap: 12px;
+    }
+}
+
+
+/* ========================================
+   14. 减少动态效果
+   ======================================== */
+
 @media (prefers-reduced-motion: reduce) {
+
+    .new-stamp .stamp-image {
+        animation: none;
+    }
 
     .goal-animation {
         animation: none;
     }
 }
-

@@ -3,13 +3,16 @@
 <html lang="ja">
 
 <head>
+
     <meta charset="UTF-8">
+
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
 
     <title>STAMP RALLY</title>
 
-    <link rel="stylesheet" href="style.css?v=7">
+    <link rel="stylesheet" href="style.css?v=9">
+
 </head>
 
 <body>
@@ -17,87 +20,106 @@
     <main class="container">
 
         <!-- 标题 -->
+
         <h1>STAMP RALLY</h1>
+
         <p>4つのスタンプを集めよう！</p>
 
+
         <!-- 集章进度 -->
+
         <h2 id="progress">0 / 4</h2>
 
+
         <!-- 四枚印章 -->
+
         <div class="stamp-grid">
+
             <div class="stamp" id="stamp1">01</div>
+
             <div class="stamp" id="stamp2">02</div>
+
             <div class="stamp" id="stamp3">03</div>
+
             <div class="stamp" id="stamp4">04</div>
+
         </div>
 
+
         <!-- 扫码结果提示 -->
+
         <p id="notice" role="status"></p>
+
+
+        <!-- 集章完成提示 -->
 
         <p id="message"></p>
 
-         <!-- 新增：GOAL 画面 -->
-           <section id="goal" hidden>
-             <img src="images/goal.svg"
-             alt="おめでとうございます！四季のスタンプをすべて集めました！"
-             class="goal-image">
-        
-            </section>
 
-         <!-- <section id="goal" hidden>
+        <!-- GOAL 画面 -->
 
-            <p class="goal-subtitle">
-               STAMP RALLY COMPLETE
-            </p>
+        <section id="goal" hidden>
 
-             <h2 class="goal-title">GOAL!</h2>
+            <img
+                src="images/goal.svg"
+                alt="おめでとうございます！四季のスタンプをすべて集めました！"
+                class="goal-image"
+            >
 
-             <img src="images/goal.svg"
-             alt="四季コンプリート記念イラスト"
-             class="goal-image">
-
-             <h3>おめでとうございます！</h3>
-
-             <p>
-                 四季のスタンプを<br>
-                 すべて集めました！
-             </p>
-
-        </section> -->
-
+        </section>
 
 
         <!-- 网页内扫码按钮 -->
-        <button id="scan-button"
-                onclick="startScanner()">
+
+        <button
+            id="scan-button"
+            onclick="startScanner()"
+        >
             QRコードを読み取る
         </button>
 
+
         <!-- 摄像头显示区域 -->
+
         <div id="reader" hidden></div>
 
+
         <!-- 关闭摄像头按钮 -->
-        <button id="stop-button"
-                onclick="stopScanner()" hidden>
+
+        <button
+            id="stop-button"
+            onclick="stopScanner()"
+            hidden
+        >
             キャンセル
         </button>
 
+
         <!-- 摄像头及扫码错误提示 -->
+
         <p id="scan-message"></p>
 
+
         <!-- 重置按钮 -->
-        <button class="reset-button"
-                onclick="resetStamps()">
+
+        <button
+            class="reset-button"
+            onclick="resetStamps()"
+        >
             リセット
         </button>
 
     </main>
 
+
     <!-- 二维码识别库 -->
+
     <script src="https://unpkg.com/html5-qrcode@2.3.8/html5-qrcode.min.js"></script>
 
+
     <!-- 集章功能 -->
-    <script src="stamp.js?v=7"></script>
+
+    <script src="stamp.js?v=9"></script>
 
 </body>
 
